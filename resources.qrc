@@ -1,0 +1,29 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/burgercake.png</file>
+        <file>images/cacao.png</file>
+        <file>images/chocoball.png</file>
+        <file>images/creamrice.png</file>
+        <file>images/curryrice.png</file>
+        <file>images/default.png</file>
+        <file>images/ebiburger.png</file>
+        <file>images/frappe.png</file>
+        <file>images/greenteabao.png</file>
+        <file>images/hotlatte.png</file>
+        <file>images/parfait.png</file>
+        <file>images/peachsoda.png</file>
+        <file>images/pus2.png</file>
+        <file>images/pus3.png</file>
+        <file>images/sundae.png</file>
+        <file>images/sushi.png</file>
+        <file>images/trufflepasta.png</file>
+        <file>images/waffles.png</file>
+        <file>images/pus5.png</file>
+        <file>images/pus6.png</file>
+        <file>images/pus7.png</file>
+        <file>images/pus8.png</file>
+        <file>images/pus9.png</file>
+        <file>images/cafetitle.jpg</file>
+        <file>images/cooking.png</file>
+    </qresource>
+</RCC>
